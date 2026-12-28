@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://github.com/user-attachments/assets/9b7daebd-7b70-4770-824e-95dcf166277b" width="375" />
+<img src="https://github.com/user-attachments/assets/14248d68-97b4-40b5-bc78-379ee3d083c5" width="375"/>
 
 
 <table align="center">
@@ -18,5 +18,5 @@
 </table>
 
 
-<p align="center"> not a kin or anything just a themed github
+<p align="center"> i am randy jade irl trust me on this one
 <p align="center"> <a href="https://harrytruther.atabook.org/" target="_blank">ata</a>  
