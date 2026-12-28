@@ -11,7 +11,7 @@
         <summary><code>read me</code></summary>
         hi i'm randy or clyde<br><br>
         i don't have strict dni rules except if you're under 15 then i rather not talk to you, otherwise i block/hide freely<br><br>
-        my main interest currently is dsaf! i also like south park and fnaf as a whole . i have tons of other minor interests though feel free to ask<br><br>
+        my main interests currently are dialtown and dsaf! i also like south park and fnaf as a whole . i have tons of other minor interests though feel free to ask<br><br>
         i love cuddling and interacting with people in my fandoms . talk to me before i harm someone<br><br>
         also sorry if i randomly follow you . i follow anybody i find cool or shares my interests
       </details>
